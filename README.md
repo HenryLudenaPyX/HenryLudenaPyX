@@ -1,8 +1,12 @@
 # Introduction
-I am a Software Engineering student passionate about Cybersecurity and Ethical Hacking. I enjoy developing security tools, performing vulnerability analysis, and documenting processes clearly. I have even participated as a speaker at conferences such as the Red Hot Cyberconference (RHC, 2026). Here you will find my projects related to penetration testing, security automation, and software development
+I am a Software Engineering student passionate about Cybersecurity and Ethical Hacking. I enjoy developing security tools, performing vulnerability analysis, and documenting processes clearly. I have even participated as a speaker at conferences such as the Red Hot Cyberconference (RHC, 2026). Here you will find my projects related to penetration testing, security automation, and software development. You can find my portfolio with my most recent achievements and labs [here](https://professional-web-page-gilt.vercel.app/en/about)
+
+# Most recent exercises
+[Web Professional Web Page](https://github.com/HenryLudenaPyX/ProfessionalWebPage)
+[Laboratories Main Page](https://github.com/HenryLudenaPyX/Cybersecurity_Labs)
 
 # Cybersecurity
-[Security Audit to Botium Toys](https://github.com/HenryLudenaPyX/Botium-Toys-Security-Audit.git) → Risk assessment report and compliance checklist  
+[Laboratories Main Page](https://github.com/HenryLudenaPyX/Cybersecurity_Labs)  
 [RSA Encoder and Decoder](https://github.com/HenryLudenaPyX/RSA_Decoder.git) → Encryption and decryption with RSA using Python
 
 ## Machines deployed:
@@ -13,6 +17,7 @@ I am a Software Engineering student passionate about Cybersecurity and Ethical H
 # Small Exercises:
 ## Web development:
 [Web Page Exercise 01](https://github.com/HenryLudenaPyX/WebExercise01.git) → Replication of a web page using HTML and CSS
+[Web Professional Web Page](https://github.com/HenryLudenaPyX/ProfessionalWebPage)
 
 ## API in Python with FastAPI:
 [api_biblioteca](https://github.com/HenryLudena/api_bilioteca) → Creation of an API in Python with Docker
