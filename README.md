@@ -2,7 +2,7 @@
 I am a Software Engineering student passionate about Cybersecurity and Ethical Hacking. I enjoy developing security tools, performing vulnerability analysis, and documenting processes clearly. I have even participated as a speaker at conferences such as the Red Hot Cyberconference (RHC, 2026). Here you will find my projects related to penetration testing, security automation, and software development. You can find my portfolio with my most recent achievements and labs [here](https://professional-web-page-gilt.vercel.app/en/about)
 
 # Most recent exercises
-[Web Professional Web Page](https://github.com/HenryLudenaPyX/ProfessionalWebPage)
+[Web Professional Web Page](https://github.com/HenryLudenaPyX/ProfessionalWebPage)  
 [Laboratories Main Page](https://github.com/HenryLudenaPyX/Cybersecurity_Labs)
 
 # Cybersecurity
