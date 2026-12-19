@@ -4,8 +4,10 @@ I am a Software Engineering student passionate about Cybersecurity and Ethical H
 # Most recent exercises
 [Web Professional Web Page](https://github.com/HenryLudenaPyX/ProfessionalWebPage)  
 [Laboratories Main Page](https://github.com/HenryLudenaPyX/Cybersecurity_Labs)
+[8D Audio Convertor](https://github.com/HenryLudenaPyX/8DAudioConvertor)
 
 # Cybersecurity
+[8D Audio Convertor](https://github.com/HenryLudenaPyX/8DAudioConvertor)
 [Laboratories Main Page](https://github.com/HenryLudenaPyX/Cybersecurity_Labs)  
 [RSA Encoder and Decoder](https://github.com/HenryLudenaPyX/RSA_Decoder.git) → Encryption and decryption with RSA using Python
 
